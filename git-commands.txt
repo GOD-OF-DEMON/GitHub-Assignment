@@ -1,0 +1,36 @@
+GitHub Assignment - Basic Git Commands
+Student Name: Harsh Kumar
+Assignment: GitHub Fundamentals and Repository Creation
+
+1. git init
+   Creates a new local Git repository in the current folder.
+
+2. git clone <repository-url>
+   Downloads a copy of a GitHub repository to the local computer.
+
+3. git status
+   Shows which files are changed, added, or ready to be committed.
+
+4. git add <file-name>
+   Stages a file so that it is included in the next commit.
+   Example: git add README.md
+   To stage all files: git add .
+
+5. git commit -m "commit message"
+   Saves a snapshot of the staged changes with a message.
+   Example: git commit -m "Add README and assignment files"
+
+6. git push
+   Uploads local commits to the GitHub repository.
+
+7. git pull
+   Downloads the latest changes from GitHub to the local computer.
+
+8. git branch
+   Lists the branches in the repository.
+
+9. git checkout -b <branch-name>
+   Creates a new branch and switches to it.
+
+10. git log
+    Shows the history of commits made in the repository.
